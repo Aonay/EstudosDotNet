@@ -1,0 +1,42 @@
+# Build results
+bin/
+obj/
+
+# User-specific files
+*.user
+*.userosscache
+*.suo
+*.userprefs
+
+# MonoDevelop
+*.pidb
+*.unityproj
+*.booproj
+
+# Visual Studio Code
+.vscode/
+
+# Rider IDE
+.idea/
+
+# Logs
+*.log
+
+# Packages
+*.nupkg
+*.snupkg
+
+# NuGet
+packages/
+.nuget/
+
+# Dotnet watch files
+.dotnetwatch/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Resharper files
+_ReSharper*/
+*.DotSettings.user
